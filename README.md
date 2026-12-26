@@ -1,4 +1,4 @@
-# fintech-transaction-analysis
+# Fintech Transaction Analysis
 A Business Analytics project exploring fintech transaction performance, customer behavior, and fraud patterns using Python and SQL.
 
 **Overall business objective**
