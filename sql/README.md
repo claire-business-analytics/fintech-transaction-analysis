@@ -1,1 +1,1 @@
-SQL scripts for fintech transaction analysis.
+(Coming soon) SQL scripts for fintech transaction analysis.
